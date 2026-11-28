@@ -1,6 +1,6 @@
-# Tech Stack & Hosting Strategy
+# **Tech Stack & Hosting Strategy**
 
-## Defined Tech Stack
+## **Defined Tech Stack**
 
 *   `React`: [used to build the interactive UI for the app]
 
@@ -8,6 +8,6 @@
 
 *   `Google Maps API`: [used to create an interactive map, which can display locations]
 
-## Hosting & Deployment Strategy
+## **Hosting & Deployment Strategy**
 
 [The application will be hosted on Firebase, and deployed in teh Apple Store and Google Play Store]
